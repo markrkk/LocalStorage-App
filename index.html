@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalStorage App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <section class="card">
+
+            <h1>LocalStorage App</h1>
+
+            <p class="descripcion">
+                Guarda tu nombre en el navegador y recupéralo aunque recargues la página.
+            </p>
+
+            <form class="formulario" id="formulario">
+
+                <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+                <button type="submit" id="guardar">
+                    Guardar
+                </button>
+
+            </form>
+
+            <button id="borrar" class="boton-secundario">
+                Borrar nombre guardado
+            </button>
+
+            <div class="panel">
+
+                <h2>Estado guardado</h2>
+
+                <p id="mensaje"></p>
+
+            </div>
+
+            <div class="panel visitas">
+
+                <h2>Contador de visitas</h2>
+
+                <p id="visitas"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
